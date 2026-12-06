@@ -82,13 +82,6 @@ USE_CALIBRATION = False
 T0_MANUAL = 5
 ```
 
-## Key Parameters
-
-| Parameter | Fresh Run | Refinement |
-|-----------|-----------|------------|
-| `USE_CALIBRATION` | `True` | `False` |
-| `T0_MANUAL` | N/A | `5-10` |
-| `exploration_scale` | `4-5` | `1-2` |
 
 ---
 Natnael Anjulo  
